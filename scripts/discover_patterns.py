@@ -102,8 +102,12 @@ def find_judge_mentions(df: pd.DataFrame, text_column: str = "text") -> Counter:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Discover judicial patterns in transcripts")
-    parser.add_argument("--raw-file", type=str, required=True, help="Path to raw data file")
+    parser = argparse.ArgumentParser(
+        description="Discover judicial patterns in transcripts"
+    )
+    parser.add_argument(
+        "--raw-file", type=str, required=True, help="Path to raw data file"
+    )
     parser.add_argument("--sample", type=int, default=1000, help="Sample size")
     parser.add_argument("--seed", type=int, default=42, help="Random seed")
     args = parser.parse_args()

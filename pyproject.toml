@@ -33,7 +33,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/soodoku/rule_of_blah"
+Repository = "https://github.com/notnews/bench_marks"
 
 [build-system]
 requires = ["uv_build"]

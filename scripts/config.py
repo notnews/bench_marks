@@ -18,11 +18,13 @@ DATA_SOURCES = {
     },
     "fox": {
         "raw_file": "fox_news_transcripts.csv.gz",
-        "dataverse_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/Q2KIES",
+        "dataverse_url": "https://dataverse.harvard.edu/dataset.xhtml?"
+        "persistentId=doi:10.7910/DVN/Q2KIES",
     },
     "msnbc": {
         "raw_file": "msnbc_transcripts.csv.gz",
-        "dataverse_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/UPJDE1",
+        "dataverse_url": "https://dataverse.harvard.edu/dataset.xhtml?"
+        "persistentId=doi:10.7910/DVN/UPJDE1",
     },
     "nbc": {
         "raw_file": "nbc_transcripts.csv.gz",
@@ -38,6 +40,6 @@ def normalize_text(text: str) -> str:
 
 def verify_quote(quote: str, text: str) -> bool:
     """Check if quote exists in article text (whitespace-normalized)."""
-    if not quote or not text:
+    if not isinstance(quote, str) or not quote.strip() or not text:
         return False
     return normalize_text(quote) in normalize_text(str(text))

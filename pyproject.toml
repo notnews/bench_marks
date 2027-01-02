@@ -3,7 +3,7 @@ name = "rule-of-blah"
 version = "0.1.0"
 description = "Analyzing how often news media mentions who appointed judges when covering court decisions"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 license = "MIT"
 authors = [
     { name = "Gaurav Sood" }
@@ -16,13 +16,11 @@ keywords = [
     "political-science",
 ]
 classifiers = [
+    "Programming Language :: Python :: 3.14",
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
     "Topic :: Scientific/Engineering",
 ]
 
